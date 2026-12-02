@@ -1,0 +1,24 @@
+name: tiki_lakehouse
+version: "0.1.0"
+config-version: 2
+
+profile: tiki_lakehouse
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  tiki_lakehouse:
+    silver:
+      +schema: silver
+      +materialized: table
+    gold:
+      +schema: gold
+      +materialized: table
+
+snapshots:
+  tiki_lakehouse:
+    +target_schema: snapshots

@@ -1,0 +1,33 @@
+{
+  "rows_benchmarked": 27860,
+  "scale_days": 20,
+  "layouts": [
+    {
+      "layout": "raw_jsonl",
+      "label": "Raw JSONL",
+      "size_mb": 9.646,
+      "compression_ratio": 1.0,
+      "full_agg_ms": 102.57,
+      "filtered_agg_ms": 98.79,
+      "filtered_speedup_x": 1.0
+    },
+    {
+      "layout": "parquet_snappy",
+      "label": "Parquet (Snappy, 1 file)",
+      "size_mb": 0.286,
+      "compression_ratio": 33.73,
+      "full_agg_ms": 3.05,
+      "filtered_agg_ms": 2.8,
+      "filtered_speedup_x": 35.3
+    },
+    {
+      "layout": "parquet_zstd_partitioned",
+      "label": "Parquet (ZSTD + Hive Partitioned)",
+      "size_mb": 0.118,
+      "compression_ratio": 81.52,
+      "full_agg_ms": 8.12,
+      "filtered_agg_ms": 4.34,
+      "filtered_speedup_x": 22.8
+    }
+  ]
+}

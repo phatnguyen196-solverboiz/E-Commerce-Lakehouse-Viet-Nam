@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: bronze
+    meta:
+      external_location: "{{ env_var('TIKI_BRONZE_DIR', '../data/bronze') }}/{name}/**/*.parquet"
+    tables:
+      - name: products
+        description: "Append-only daily Bronze snapshots of Tiki product listings (Hive-partitioned by dt)."
+      - name: reviews
+        description: "Append-only Bronze historical Tiki reviews (PII-free)."

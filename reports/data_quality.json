@@ -1,0 +1,151 @@
+{
+  "layer_counts": {
+    "bronze_products": 1393,
+    "bronze_reviews": 2999,
+    "silver_stg_products": 1393,
+    "silver_quarantine_products": 0,
+    "silver_stg_reviews": 2999,
+    "scd2_dim_product_total": 1393,
+    "scd2_dim_product_current": 1393,
+    "gold_dim_seller": 103,
+    "gold_dim_category": 5,
+    "gold_dim_date": 2789,
+    "gold_fct_product_daily": 1393,
+    "gold_fct_reviews": 2999,
+    "gold_price_anomalies": 33
+  },
+  "quarantine_breakdown": [],
+  "category_marts": [
+    {
+      "category_name": "Điện Thoại - Máy Tính Bảng",
+      "active_skus": 114,
+      "active_sellers": 14,
+      "median_price_vnd": 5690000,
+      "avg_discount_pct": 8.15,
+      "avg_rating": 4.9,
+      "total_units_sold": 33640,
+      "est_cumulative_gmv_billion_vnd": 397.83
+    },
+    {
+      "category_name": "Nhà Sách Tiki",
+      "active_skus": 320,
+      "active_sellers": 1,
+      "median_price_vnd": 108150,
+      "avg_discount_pct": 21.71,
+      "avg_rating": 4.9,
+      "total_units_sold": 1220326,
+      "est_cumulative_gmv_billion_vnd": 156.88
+    },
+    {
+      "category_name": "Nhà Cửa - Đời Sống",
+      "active_skus": 320,
+      "active_sellers": 2,
+      "median_price_vnd": 298540,
+      "avg_discount_pct": 44.66,
+      "avg_rating": 4.71,
+      "total_units_sold": 322018,
+      "est_cumulative_gmv_billion_vnd": 129.92
+    },
+    {
+      "category_name": "Laptop - Máy Vi Tính - Linh Kiện",
+      "active_skus": 319,
+      "active_sellers": 43,
+      "median_price_vnd": 420000,
+      "avg_discount_pct": 10.97,
+      "avg_rating": 4.76,
+      "total_units_sold": 114795,
+      "est_cumulative_gmv_billion_vnd": 111.04
+    },
+    {
+      "category_name": "Thiết Bị Số - Phụ Kiện Số",
+      "active_skus": 320,
+      "active_sellers": 26,
+      "median_price_vnd": 287000,
+      "avg_discount_pct": 15.18,
+      "avg_rating": 4.77,
+      "total_units_sold": 167825,
+      "est_cumulative_gmv_billion_vnd": 53.76
+    }
+  ],
+  "top_sellers": [
+    {
+      "seller_name": "Tiki Trading",
+      "catalog_skus": 949,
+      "total_units_sold": 1794885.0,
+      "avg_catalog_rating": 3.71,
+      "reviews_sampled": 2760,
+      "negative_review_pct": 6.52,
+      "median_days_to_review": 4.9
+    },
+    {
+      "seller_name": "Seller #127051",
+      "catalog_skus": 21,
+      "total_units_sold": 9218.0,
+      "avg_catalog_rating": 4.74,
+      "reviews_sampled": 0,
+      "negative_review_pct": NaN,
+      "median_days_to_review": NaN
+    },
+    {
+      "seller_name": "Seller #54282",
+      "catalog_skus": 17,
+      "total_units_sold": 8473.0,
+      "avg_catalog_rating": 4.69,
+      "reviews_sampled": 0,
+      "negative_review_pct": NaN,
+      "median_days_to_review": NaN
+    },
+    {
+      "seller_name": "Seller #313025",
+      "catalog_skus": 11,
+      "total_units_sold": 6621.0,
+      "avg_catalog_rating": 4.83,
+      "reviews_sampled": 0,
+      "negative_review_pct": NaN,
+      "median_days_to_review": NaN
+    },
+    {
+      "seller_name": "Seller #41007",
+      "catalog_skus": 7,
+      "total_units_sold": 4724.0,
+      "avg_catalog_rating": 4.79,
+      "reviews_sampled": 0,
+      "negative_review_pct": NaN,
+      "median_days_to_review": NaN
+    },
+    {
+      "seller_name": "Seller #183951",
+      "catalog_skus": 22,
+      "total_units_sold": 4214.0,
+      "avg_catalog_rating": 3.8,
+      "reviews_sampled": 0,
+      "negative_review_pct": NaN,
+      "median_days_to_review": NaN
+    },
+    {
+      "seller_name": "Seller #162657",
+      "catalog_skus": 3,
+      "total_units_sold": 2908.0,
+      "avg_catalog_rating": 4.63,
+      "reviews_sampled": 0,
+      "negative_review_pct": NaN,
+      "median_days_to_review": NaN
+    },
+    {
+      "seller_name": "Seller #175147",
+      "catalog_skus": 24,
+      "total_units_sold": 2155.0,
+      "avg_catalog_rating": 4.15,
+      "reviews_sampled": 0,
+      "negative_review_pct": NaN,
+      "median_days_to_review": NaN
+    }
+  ],
+  "review_profile": {
+    "min_date": "2019-04-15",
+    "max_date": "2026-12-02",
+    "avg_rating": 4.62,
+    "median_days_to_review": 4.9,
+    "photo_review_pct": 58.5
+  }
+}

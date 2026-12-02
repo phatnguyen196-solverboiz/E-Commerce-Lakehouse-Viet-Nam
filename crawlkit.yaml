@@ -1,0 +1,4 @@
+# crawlkit project config for E-Commerce-Lakehouse-Viet-Nam
+data_dir: data
+adapters_dir: adapters
+run: [tiki_products, tiki_reviews]

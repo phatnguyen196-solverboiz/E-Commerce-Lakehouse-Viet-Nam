@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: stg_products
+    description: "Cleaned, contract-valid daily Tiki product snapshots."
+    columns:
+      - name: product_id
+        tests: [not_null]
+      - name: snapshot_date
+        tests: [not_null]
+      - name: price
+        tests: [not_null]
+      - name: category_slug
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['books', 'phones_tablets', 'laptop_it', 'home_living', 'digital_accessories', 'other']
+
+  - name: quarantine_products
+    description: "Dead-letter records violating product data contracts."
+    columns:
+      - name: quarantine_reason
+        tests: [not_null]
+
+  - name: stg_reviews
+    description: "Cleaned, deduplicated historical Vietnamese Tiki reviews (PII-free)."
+    columns:
+      - name: review_id
+        tests: [not_null, unique]
+      - name: product_id
+        tests: [not_null]
+      - name: rating
+        tests:
+          - not_null
+          - accepted_values:
+              values: [1, 2, 3, 4, 5]
+      - name: rating_sentiment
+        tests:
+          - accepted_values:
+              values: ['negative', 'neutral', 'positive']

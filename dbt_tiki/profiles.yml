@@ -1,0 +1,9 @@
+tiki_lakehouse:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('TIKI_DUCKDB_PATH', '../data/lakehouse.duckdb') }}"
+      threads: 4
+      extensions:
+        - parquet

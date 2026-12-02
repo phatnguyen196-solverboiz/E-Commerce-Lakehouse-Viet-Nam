@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+data/
+dbt_tiki/target/
+dbt_tiki/logs/
+dbt_tiki/dbt_packages/

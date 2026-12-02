@@ -1,0 +1,67 @@
+version: 2
+
+models:
+  - name: dim_category
+    columns:
+      - name: category_id
+        tests: [not_null, unique]
+
+  - name: dim_seller
+    columns:
+      - name: seller_id
+        tests: [not_null, unique]
+
+  - name: dim_date
+    columns:
+      - name: date_day
+        tests: [not_null, unique]
+
+  - name: dim_product
+    description: "SCD Type 2 product dimension tracking price, discount & sales changes."
+    columns:
+      - name: product_sk
+        tests: [not_null, unique]
+      - name: product_id
+        tests: [not_null]
+      - name: valid_from
+        tests: [not_null]
+
+  - name: fct_product_daily
+    columns:
+      - name: product_daily_sk
+        tests: [not_null, unique]
+      - name: category_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_category')
+              field: category_id
+      - name: seller_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_seller')
+              field: seller_id
+      - name: snapshot_date
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_day
+
+  - name: fct_reviews
+    columns:
+      - name: review_id
+        tests: [not_null, unique]
+      - name: seller_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_seller')
+              field: seller_id
+      - name: review_date
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_day

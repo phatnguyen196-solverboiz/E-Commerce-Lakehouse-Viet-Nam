@@ -23,7 +23,7 @@
 
 ## 3. Gold Mart — Category Pricing & Cumulative GMV
 
-| Category | Active SKUs | Sellers | Median Price (VND) | Avg Discount | Avg Rating | Units Sold | Est. Cum. GMV (Tỷ VNĐ) |
+| Category | Active SKUs | Sellers | Median Price (VND) | Avg Discount | Avg Rating | Units Sold | Est. Cum. GMV (billion VND) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Điện Thoại - Máy Tính Bảng | 114 | 14 | 5,690,000 | 8.2% | 4.90 | 33,640 | 397.8 |
 | Nhà Sách Tiki | 320 | 1 | 108,150 | 21.7% | 4.90 | 1,220,326 | 156.9 |

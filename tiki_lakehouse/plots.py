@@ -75,7 +75,7 @@ def _plot_category_marts(quality: dict, out: Path) -> Path:
     ax1.barh(y, gmv[::-1], color="#1d4ed8")
     ax1.set_yticks(y)
     ax1.set_yticklabels(names[::-1], fontsize=9)
-    ax1.set_xlabel("Est. Cumulative GMV (Tỷ VNĐ)")
+    ax1.set_xlabel("Est. Cumulative GMV (billion VND)")
     ax1.set_title("Gold Mart: Cumulative GMV by Category")
 
     ax2.barh(y, disc[::-1], color="#0d9488")

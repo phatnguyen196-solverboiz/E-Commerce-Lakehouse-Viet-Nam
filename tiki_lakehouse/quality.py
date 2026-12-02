@@ -144,7 +144,7 @@ def _render_quality_md(rep: dict[str, Any]) -> str:
         "",
         "## 3. Gold Mart — Category Pricing & Cumulative GMV",
         "",
-        "| Category | Active SKUs | Sellers | Median Price (VND) | Avg Discount | Avg Rating | Units Sold | Est. Cum. GMV (Tỷ VNĐ) |",
+        "| Category | Active SKUs | Sellers | Median Price (VND) | Avg Discount | Avg Rating | Units Sold | Est. Cum. GMV (billion VND) |",
         "|---|---:|---:|---:|---:|---:|---:|---:|",
     ]
     for m in rep["category_marts"]:

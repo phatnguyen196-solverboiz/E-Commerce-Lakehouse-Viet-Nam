@@ -10,3 +10,4 @@ data/
 dbt_tiki/target/
 dbt_tiki/logs/
 dbt_tiki/dbt_packages/
+dbt_tiki/.user.yml
